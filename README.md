@@ -35,4 +35,4 @@ Read [ECOSYSTEM-RULES.md](ECOSYSTEM-RULES.md) before cross-repository changes. P
 - [zskbot/OPECLAX](https://github.com/zskbot/OPECLAX)
 - [zskbot/okk.ai](https://github.com/zskbot/okk.ai)
 - [zskbot/OPECLAX-PAGES-PREVIEW](https://github.com/zskbot/OPECLAX-PAGES-PREVIEW)
-- [zskbot/docs-developer-toôls](https://github.com/zskbot/docs-developer-to%C3%B4ls)
+- [zskbot/docs-developer-tools](https://github.com/zskbot/docs-developer-to%C3%B4ls)
