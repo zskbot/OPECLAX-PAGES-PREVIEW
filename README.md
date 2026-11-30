@@ -5,7 +5,7 @@ Static GitHub Pages review surface for the **OPECLAX × OKK connected developer 
 - **OPECLAX** — central Control Plane and ecosystem orchestrator.
 - **OKK** — managed developer platform within the same ecosystem.
 - **OPECLAX-PAGES-PREVIEW** — static review/presentation surface only.
-- **docs-developer-toôls** — supporting developer documentation and tools.
+- **docs-developer-tools** — supporting developer documentation and tools.
 
 ## Preview contents
 
@@ -35,4 +35,4 @@ Read [ECOSYSTEM-RULES.md](ECOSYSTEM-RULES.md) before cross-repository changes. P
 - [zskbot/OPECLAX](https://github.com/zskbot/OPECLAX)
 - [zskbot/okk.ai](https://github.com/zskbot/okk.ai)
 - [zskbot/OPECLAX-PAGES-PREVIEW](https://github.com/zskbot/OPECLAX-PAGES-PREVIEW)
-- [zskbot/docs-developer-tools](https://github.com/zskbot/docs-developer-to%C3%B4ls)
+- [zskbot/docs-developer-tools](https://github.com/zskbot/docs-developer-tools)
